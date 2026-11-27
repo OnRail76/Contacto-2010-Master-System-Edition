@@ -1,0 +1,83 @@
+{
+ "p1": {
+  "tiles": 140,
+  "btiles": 81,
+  "tbase": 70,
+  "bbase": 210,
+  "top_h": 4,
+  "bot_h": 4,
+  "boss_w": 8,
+  "boss_h": 16,
+  "solid": 1,
+  "sprn": 56,
+  "spr_extra": {}
+ },
+ "p2": {
+  "tiles": 110,
+  "btiles": 110,
+  "tbase": 70,
+  "bbase": 180,
+  "top_h": 4,
+  "bot_h": 4,
+  "boss_w": 17,
+  "boss_h": 10,
+  "solid": 1,
+  "sprn": 56,
+  "spr_extra": {}
+ },
+ "p3": {
+  "tiles": 95,
+  "btiles": 125,
+  "tbase": 70,
+  "bbase": 165,
+  "top_h": 4,
+  "bot_h": 4,
+  "boss_w": 18,
+  "boss_h": 8,
+  "solid": 1,
+  "sprn": 40,
+  "spr_extra": {}
+ },
+ "p4": {
+  "tiles": 80,
+  "btiles": 141,
+  "tbase": 70,
+  "bbase": 150,
+  "top_h": 4,
+  "bot_h": 4,
+  "boss_w": 12,
+  "boss_h": 16,
+  "solid": 1,
+  "sprn": 48,
+  "spr_extra": {}
+ },
+ "p5": {
+  "tiles": 97,
+  "btiles": 124,
+  "tbase": 70,
+  "bbase": 167,
+  "top_h": 4,
+  "bot_h": 4,
+  "boss_w": 13,
+  "boss_h": 14,
+  "solid": 0,
+  "sprn": 35,
+  "spr_extra": {
+   "BOLT1": 131,
+   "BOLT2": 132,
+   "TELE": 133
+  }
+ },
+ "final": {
+  "tiles": 239,
+  "rows": 24
+ },
+ "title": {
+  "tiles": 148,
+  "rows": 24,
+  "fb_tiles": 36
+ },
+ "bg_common_n": 70,
+ "spr_total": 155,
+ "spr_common": 99
+}
